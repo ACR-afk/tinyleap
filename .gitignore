@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Database (local dev only)
+server/tinyleap.db
+server/tinyleap.db-shm
+server/tinyleap.db-wal
+
+# Uploads (user-generated content, not code)
+uploads/
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Build output
+client/dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
